@@ -16,8 +16,8 @@ import qrcode
 from io import BytesIO
 
 # ==================== CONFIG ====================
-BOT_TOKEN = "YOUR_BOT_TOKEN"
-ADMIN_IDS = []
+BOT_TOKEN = "8743982479:AAGGxTeZ5ikvGqrhKcjS8ec-IYuCixGZEMw"
+ADMIN_IDS = [8681659728]
 DATABASE_PATH = 'bot_database.db'
 PORT = int(os.getenv('PORT', 8080))
 
